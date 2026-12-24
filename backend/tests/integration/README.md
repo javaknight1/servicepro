@@ -37,7 +37,7 @@ Makefile in this directory).
 ## Prerequisites
 
 - Docker and Docker Compose
-- Go matching `backend/go.mod` (`go 1.26`, toolchain go1.27.3)
+- Go matching `backend/go.mod` (`go 1.26`, toolchain go1.27.5)
 - Make
 
 ## Quick Start

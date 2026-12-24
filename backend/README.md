@@ -4,7 +4,7 @@ Go backend service for the ServicePro platform.
 
 ## Tech Stack
 
-- **Language**: Go 1.26 (toolchain go1.27.3, see `go.mod`)
+- **Language**: Go 1.26 (toolchain go1.27.5, see `go.mod`)
 - **Framework**: Gin
 - **Database**: PostgreSQL 18 with GORM (Neon in production, AWS us-east-2)
 - **Cache**: Redis (optional; in-memory fallback)

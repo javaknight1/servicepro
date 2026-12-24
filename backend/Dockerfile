@@ -40,7 +40,8 @@ FROM alpine:3.22
 # ca-certificates: outbound TLS (Neon, Stripe, Resend, Sentry, PostHog).
 # tzdata: tenant business-hours / timezone handling.
 # busybox wget (in the base image) is used by HEALTHCHECK.
-RUN apk add --no-cache ca-certificates tzdata \
+RUN apk upgrade --no-cache \
+ && apk add --no-cache ca-certificates tzdata \
  && addgroup -S -g 10001 app \
  && adduser -S -D -H -u 10001 -G app app
 
